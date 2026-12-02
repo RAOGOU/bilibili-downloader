@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>bilibili downloader</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="download.mjs"></script>
+</head>
+<body class="download">
+  <main>
+    <header>
+      <img src="icon.png" width="52" height="52" alt="">
+      <div>
+        <h1>bilibili downloader</h1>
+        <p id="title">正在读取视频…</p>
+      </div>
+    </header>
+    <section aria-label="下载设置">
+      <div class="fields">
+        <label id="part-field" for="part" hidden>视频分段<select id="part" disabled></select></label>
+        <label for="quality">画质<select id="quality" disabled></select></label>
+      </div>
+      <dl class="metrics">
+        <dt>总文件大小</dt><dd id="size">—</dd>
+        <dt>下载速度</dt><dd id="speed">— MB/s</dd>
+        <dt>保存目录</dt><dd id="directory-name">未选择</dd>
+      </dl>
+      <button id="directory" class="secondary" disabled>选择保存目录</button>
+      <div class="actions">
+        <button id="save" disabled>保存 MP4</button>
+        <button id="reload" class="secondary" disabled>刷新画质</button>
+        <button id="cancel" class="secondary" hidden>取消</button>
+      </div>
+      <progress id="progress" max="100" hidden aria-label="下载进度"></progress>
+      <p id="status" role="status" aria-live="polite">正在连接 B 站…</p>
+    </section>
+  </main>
+</body>
+</html>

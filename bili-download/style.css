@@ -1,0 +1,32 @@
+:root { color-scheme: light; font: 15px/1.55 system-ui, 'Microsoft YaHei', sans-serif; background: #f4f7fb; color: #202534; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+h1 { margin: 0; font-size: 1.55rem; letter-spacing: -.025em; }
+p { margin: .4rem 0 0; color: #526074; overflow-wrap: anywhere; }
+.popup { width: 290px; background: white; padding: 20px; }
+.popup h1 { font-size: 1.22rem; }
+.popup button { margin-top: 16px; width: 100%; }
+.download { padding: 14px 10px; }
+.fields:has(#part-field[hidden]) { grid-template-columns: minmax(0, 1fr); }
+main { max-width: 660px; margin: auto; border: 1px solid #dfe6ef; border-radius: 22px; background: #fff; box-shadow: 0 14px 38px #17294312; overflow: hidden; }
+header { display: flex; gap: 16px; align-items: start; padding: 26px; background: #edf7fd; border-bottom: 1px solid #dfe6ef; }
+header img { flex: none; }
+section { padding: 26px; }
+.fields { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 14px; }
+label { display: grid; gap: 8px; font-weight: 650; }
+select, button { font: inherit; border-radius: 10px; min-height: 42px; }
+select { width: 100%; border: 1px solid #c6d0dd; color: inherit; padding: 6px 10px; background: #fff; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.metrics { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 14px; margin: 16px 0 12px; }
+.metrics dt { color: #526074; }
+.metrics dd { margin: 0; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+button { padding: 8px 17px; font-weight: 650; color: #fff; background: #006c93; border: 1px solid transparent; cursor: pointer; }
+button.secondary { background: #eef3f8; color: #25435c; }
+button:hover:not(:disabled) { filter: brightness(.91); }
+button:disabled, select:disabled { opacity: .52; cursor: default; }
+:focus-visible { outline: 2px solid #08698a; outline-offset: 3px; }
+progress { display: block; width: 100%; margin-top: 16px; accent-color: #006c93; }
+#status { margin-top: 14px; }
+#status[data-error] { color: #a12846; }
+@media (max-width: 430px) { .fields { grid-template-columns: 1fr; } header, section { padding: 18px; } }
